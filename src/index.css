@@ -1,0 +1,149 @@
+@font-face {
+  font-family: Barlow;
+  font-display: swap;
+  font-weight: 500;
+  src: url("../public/fonts/BarlowSemiCondensed-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: Barlow;
+  font-display: swap;
+  font-weight: 600;
+  src: url("../public/fonts/BarlowSemiCondensed-SemiBold.ttf")
+    format("truetype");
+}
+
+:root {
+  --purple-50: hsl(260 100% 95%);
+  --purple-300: hsl(264 82% 80%);
+  --purple-500: hsl(263 55% 52%);
+
+  --white: hsl(0 0% 100%);
+  --grey-100: hsl(214 17% 92%);
+  --grey-200: hsl(0 0% 81%);
+  --grey-400: hsl(224 10% 45%);
+  --grey-500: hsl(217 19% 35%);
+  --dark-blue: hsl(219 29% 14%);
+  --black: hsl(0 0% 7%);
+
+  --font-size: clamp(
+    15px,
+    calc(15px + (100vw - 375px) * ((21 - 15) / (1440 - 375))),
+    21px
+  );
+  --font-family: Barlow, Arial, Helvetica, sans-serif;
+
+  --font-preset-1: 600 1.375em/1.2 var(--font-family);
+  --font-preset-2-bold: 600 0.875em/1.375 var(--font-family);
+  --font-preset-2: 500 0.875em/1.375 var(--font-family);
+  --font-preset-3: 500 0.75em/1.2 var(--font-family);
+}
+
+@media (min-width: 48rem) {
+  :root {
+  }
+}
+
+@media (min-width: 72rem) {
+  :root {
+  }
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  padding-inline: 2em;
+  margin-block: 5em;
+
+  line-height: 1.2;
+  font-weight: 500;
+  font-size: var(--font-size);
+  font-family: var(--font-family);
+
+  background-color: var(--grey-100);
+  color: var(--grey-500);
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 1.125em;
+  padding-inline: 2.375em;
+  padding-block: 2em;
+
+  border-radius: 0.5em;
+
+  background-color: var(--white);
+  color: var(--grey-400);
+}
+
+article h1 {
+  font: var(--font-preset-1);
+  color: var(--grey-500);
+}
+
+article p {
+  font: var(--font-preset-2);
+}
+
+article header img {
+  float: inline-start;
+  margin-inline-end: 1em;
+
+  border-radius: 100%;
+  height: 2.125em;
+}
+
+article header strong {
+  vertical-align: top;
+
+  font: var(--font-preset-2-bold);
+  color: var(--grey-500);
+}
+
+article header mark {
+  color: inherit;
+  background: inherit;
+
+  vertical-align: top;
+
+  font: var(--font-preset-3);
+}
+
+.span-2 {
+  grid-row: span 2;
+}
+
+.purple-bg {
+  background-color: var(--purple-500);
+}
+
+.dark-blue-bg {
+  background-color: var(--grey-500);
+}
+
+.black-bg {
+  background-color: var(--black);
+}
+
+.dark-theme {
+  color: var(--grey-200);
+}
+
+.dark-theme h1 {
+  color: var(--grey-100);
+}
+
+.dark-theme strong {
+  color: var(--grey-100);
+}
+
+.halo {
+  border: 0.125em solid var(--purple-300);
+}
