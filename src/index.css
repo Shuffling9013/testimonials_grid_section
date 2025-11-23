@@ -62,12 +62,19 @@
     --area-2: span 1 / span 2;
     --area-3: span 1 / span 2;
   }
+
+  .purple-bg {
+    background-image: url("../public/images/bg-pattern-quotation.svg");
+    background-repeat: no-repeat;
+    background-position: 90% 0;
+    background-size: 20%;
+  }
 }
 
 @media (min-width: 1440px) {
   :root {
-    --line-height-1: 1.375;
-    --line-height-2: 1.5;
+    --line-height-1: 1.35;
+    --line-height-2: 1.425;
 
     --area-3: 1 / 4 / span 2; /* col-min-width < (1440px - 2pad - 3gap) / 4 */
   }
@@ -107,6 +114,7 @@ article {
   padding-block: 2em;
 
   border-radius: 0.5em;
+  box-shadow: 2em 3em 2em hsl(from var(--grey-500) h s l / 25%);
 
   background-color: var(--white);
   color: var(--grey-400);
